@@ -1,13 +1,35 @@
-Welcome to the WorldGen-Editor wiki!
-The mod now works through a datapack-style world preset. For a new world, choose this world type:
+### What the mod is
 
-```text
-WorldGen Editor: Islands
-```
+WorldGen Editor is a JSON-driven Minecraft world generation mod for building island worlds without writing a full custom datapack by hand.
 
-Inside this preset, Minecraft still uses the normal `minecraft:noise` generator, but with two modded worldgen resources:
+It is designed for:
 
-- `worldgen_editor:island_biome_source` selects ocean and land biomes before chunk generation.
-- `worldgen_editor:island_final_density` softly reshapes vanilla density so oceans form around configured islands.
+- players who want custom island maps;
+- modpack authors who want repeatable island layouts;
+- developers who want to prototype world layouts quickly;
+- server owners who want controlled archipelago-style worlds.
 
-This is much more stable than replacing generator internals after the vanilla generator has already been created.
+### Main features
+
+- JSON-based island generation from `config/worldgen_editor/continents.json`
+- datapack-style world preset: `WorldGen Editor: Islands`
+- support for single islands, ocean cuts, and generated archipelagos
+- soft terrain reshaping instead of flat forced terrain replacement
+- climate-aware land and ocean biome selection
+- per-entry biome exclusions
+- reload command for future chunk generation
+- support for Fabric, Forge, and NeoForge
+- separate previewer for planning layouts before creating a world
+
+### How it works
+
+The mod does **not** hard-replace all world generation with one flat custom generator.  
+Instead, it works closer to vanilla:
+
+1. the custom world preset is selected;
+2. vanilla noise generation remains the base;
+3. the mod reads island entries from `continents.json`;
+4. those entries are turned into an island mask;
+5. the mask influences terrain shape, ocean placement, and biome routing.
+
+That approach makes the result more stable and more compatible with normal Minecraft terrain features. vanilla generator has already been created.
