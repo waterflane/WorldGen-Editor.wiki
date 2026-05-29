@@ -1,3 +1,5 @@
+**# ATTENTION!!! THIS WIKI IS UNDER DEVELOPMENT AND IS A NEW, UNRELEASED VERSION**
+
 ### What the mod is
 
 WorldGen Editor is a JSON-driven Minecraft world generation mod for building island worlds without writing a full custom datapack by hand.
