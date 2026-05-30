@@ -1,5 +1,3 @@
-# ** ATTENTION!!! THIS WIKI IS UNDER DEVELOPMENT AND IS A NEW, UNRELEASED VERSION**
-
 ### What the mod is
 
 WorldGen Editor is a JSON-driven Minecraft world generation mod for building island worlds without writing a full custom datapack by hand.
@@ -18,6 +16,7 @@ It is designed for:
 - support for single islands, ocean cuts, and generated archipelagos
 - soft terrain reshaping instead of flat forced terrain replacement
 - climate-aware land and ocean biome selection
+- manual per-entry temperature control
 - per-entry biome exclusions
 - reload command for future chunk generation
 - support for Fabric, Forge, and NeoForge
@@ -34,4 +33,4 @@ Instead, it works closer to vanilla:
 4. those entries are turned into an island mask;
 5. the mask influences terrain shape, ocean placement, and biome routing.
 
-That approach makes the result more stable and more compatible with normal Minecraft terrain features. vanilla generator has already been created.
+That approach makes the result more stable and more compatible with normal Minecraft terrain features.
